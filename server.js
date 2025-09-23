@@ -5,7 +5,7 @@ require('dotenv').config(); // This loads the .env file
 
 const Internship = require('./models/Internship'); // Import the Internship model
 const Placement = require('./models/Placement'); // Add this line
-const Contact = require('./models/Contact');     // And this line
+const Contact = require('./models/contact');    // And this line
 const app = express();
 const PORT = process.env.PORT || 3000;
 
